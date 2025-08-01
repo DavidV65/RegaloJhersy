@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Para mi novia Jhersy 💖</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe Script', cursive;
+      overflow: hidden;
+    }
+
+    .intro, .main-content {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      transition: opacity 2s ease;
+    }
+
+    .intro {
+      background-color: black;
+      color: white;
+      z-index: 10;
+    }
+
+    .main-content {
+      background: linear-gradient(to bottom right, #ffccd5, #ffe6eb);
+      color: #b30059;
+      opacity: 0;
+      z-index: 1;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .typing {
+      font-size: 2em;
+      border-right: 2px solid #ff69b4;
+      white-space: nowrap;
+      overflow: hidden;
+      animation: typing 5s steps(40, end), blink 0.75s step-end infinite;
+    }
+
+    #mensaje2, #mensaje3 {
+      opacity: 0;
+      font-size: 1.5em;
+      margin-top: 20px;
+      animation: fadeIn 3s ease forwards;
+    }
+
+    #mensaje2 { animation-delay: 6s; }
+    #mensaje3 { animation-delay: 11s; }
+
+    h1 {
+      font-size: 3em;
+      color: #ff0066;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      font-size: 2em;
+      color: #cc0066;
+      margin-bottom: 30px;
+    }
+
+    p {
+      font-size: 1.3em;
+      background: rgba(255, 255, 255, 0.6);
+      padding: 15px;
+      border-radius: 15px;
+      display: inline-block;
+      max-width: 600px;
+    }
+
+    .heart {
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background-color: red;
+      transform: rotate(-45deg);
+      animation: float 10s infinite ease-in-out;
+    }
+
+    .heart::before,
+    .heart::after {
+      content: "";
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background-color: red;
+      border-radius: 50%;
+    }
+
+    .heart::before {
+      top: -10px;
+      left: 0;
+    }
+
+    .heart::after {
+      left: 10px;
+      top: 0;
+    }
+
+    @keyframes fall {
+      0% {
+        transform: translateY(-100px) rotate(0deg);
+        opacity: 0;
+      }
+      10% {
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    @keyframes typing {
+      from { width: 0 }
+      to { width: 100% }
+    }
+
+    @keyframes blink {
+      50% { border-color: transparent }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes float {
+      0% {
+        transform: translateY(100vh) rotate(-45deg);
+        opacity: 0;
+      }
+      50% {
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-10vh) rotate(-45deg);
+        opacity: 0;
+      }
+    }
+
+    
+
+    audio { display: none; }
+  </style>
+</head>
+<body>
+  <!-- Introducción con fondo negro -->
+  <div class="intro" id="intro">
+    <div class="typing">Feliz Día de la Novia, mi amor Jhersy 💖</div>
+    <div id="mensaje2">Eres mi todo. Te amo con el alma. — Tu David 💞</div>
+    <div id="mensaje3">Gracias por hacer de mi vida algo tan especial. Nunca dejes de sonreír 🌹</div>
+  </div>
+
+  <!-- Contenido principal -->
+  <div class="main-content" id="main">
+    <h1>💘 Para mi hermosa Jhersy 💘</h1>
+    <h2>Feliz Día de la Novia 💐</h2>
+    <p>
+      Hoy quiero recordarte lo afortunado que soy de tenerte en mi vida. <br/>
+      Tu sonrisa, tu ternura y tu forma de ser hacen de cada día algo especial. <br/><br/>
+      Gracias por regalarme tanto amor, por ser mi compañera, mi apoyo y mi alegría. <br/>
+      Eres increíble, y no hay un solo día que no me sienta orgulloso de ti. 💖<br/><br/>
+      ¡Feliz 1 de agosto, mi amor! Te amo con todo mi corazón. 💝<br/>
+      <strong>— Con todo mi amor, tu David 💞</strong>
+    </p>
+  </div>
+
+  <!-- corazones flotando -->
+  <script>
+    const heartCount = 30;
+
+    for (let i = 0; i < heartCount; i++) {
+      const heart = document.createElement('div');
+      heart.className = 'heart';
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDuration = (Math.random() * 5 + 5) + "s";
+      document.body.appendChild(heart);
+    }
+
+   
+
+    
+// Animación de transición al contenido principal
+setTimeout(() => {
+  document.getElementById('intro').style.opacity = 0;
+  document.getElementById('main').style.opacity = 1;
+}, 15000); // después de 15 segundos
+
+
+
+
+</script>
+  </script>
+</body>
+</html>
